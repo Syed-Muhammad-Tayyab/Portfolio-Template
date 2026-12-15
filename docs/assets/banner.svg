@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <defs>
+    <pattern id="d" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.6" fill="#ededea" opacity=".18"/></pattern>
+    <radialGradient id="g" cx="80%" cy="30%" r="60%"><stop offset="0" stop-color="#ff4a1c" stop-opacity=".45"/><stop offset="1" stop-color="#ff4a1c" stop-opacity="0"/></radialGradient>
+    <style>
+      .t{font:500 92px 'Inter Tight','Helvetica Neue',Arial,sans-serif;fill:#ededea;letter-spacing:-5px}
+      .s{font:400 20px 'Inter Tight',Arial,sans-serif;fill:#7d7d78}
+      .h{font:500 15px 'Inter Tight',Arial,sans-serif;fill:#ededea}
+      .r1{animation:up 1s cubic-bezier(.2,.8,.2,1) both}
+      .r2{animation:up 1s .15s cubic-bezier(.2,.8,.2,1) both}
+      .r3{animation:fade 1.2s .5s both}
+      .dot{animation:pulse 2.4s ease-in-out infinite}
+      .glow{animation:drift 8s ease-in-out infinite alternate}
+      @keyframes up{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+      @keyframes fade{from{opacity:0}to{opacity:1}}
+      @keyframes pulse{50%{r:14}}
+      @keyframes drift{to{transform:translateX(-120px)}}
+    </style>
+  </defs>
+  <rect width="1200" height="360" fill="#0a0a0a"/>
+  <rect width="1200" height="360" fill="url(#d)"/>
+  <rect class="glow" width="1320" height="360" fill="url(#g)"/>
+  <line x1="0" y1="44" x2="1200" y2="44" stroke="#262624"/>
+  <text x="600" y="28" text-anchor="middle" class="h">Developed by Syed Muhammad Tayyab</text>
+  <text x="48" y="170" class="t r1">syed m. tayyab</text>
+  <text x="48" y="262" class="t r2">portfolio template<tspan fill="#ff4a1c">.</tspan></text>
+  <circle class="dot" cx="1130" cy="120" r="9" fill="#ff4a1c"/>
+  <text x="48" y="320" class="s r3">full-stack developer · security-minded engineer · free html / css / js template</text>
+</svg>

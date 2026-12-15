@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<!--
+  ============================================================
+  Portfolio Template — art-director style
+  Developed by Syed Muhammad Tayyab
+  https://github.com/Syed-Muhammad-Tayyab
+  ============================================================
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio Template — Syed Muhammad Tayyab</title>
+<meta name="claude:search" content="A dark, minimal art-director style portfolio website for a full-stack developer and designer. Visitors browse ongoing projects, selected work, a journal, and a sideways project scroller, with a live clock and an Esc key effects mode. Near-black page with large lowercase type, generative dot art and gradient project tiles, similar to an award-site designer portfolio.">
+<meta name="description" content="Portfolio Template by Syed Muhammad Tayyab — full-stack MERN developer and security-minded engineer from Islamabad, Pakistan.">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Loader -->
+<div class="loader" id="loader" aria-hidden="true">
+  <span class="loader-num" id="loaderNum">0</span>
+  <span class="loader-txt">portfolio template</span>
+</div>
+
+<a class="skip" href="#main">skip to content</a>
+
+<!-- Developer credit strip -->
+<div class="credit">Developed by Syed Muhammad Tayyab</div>
+
+<!-- Header -->
+<header class="head" id="top">
+  <a class="brand" href="#top">
+    <b>Portfolio Template</b>
+    <span>syed muhammad tayyab</span>
+  </a>
+  <nav class="nav" aria-label="Main">
+    <a href="#work">work</a>
+    <a href="#lab">lab</a>
+    <a href="#journal">experience</a>
+    <a href="#info">information</a>
+    <a href="#archive">archive</a>
+    <a href="#contact">contact</a>
+  </nav>
+  <div class="head-right">
+    <span class="clock" data-clock>--:--:--</span>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">menu</button>
+  </div>
+</header>
+
+<!-- Fullscreen menu -->
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Overlay">
+    <a href="#top">home</a>
+    <a href="#work">work</a>
+    <a href="#lab">lab</a>
+    <a href="#journal">experience</a>
+    <a href="#info">information</a>
+    <a href="#archive">archive</a>
+    <a href="#contact">contact</a>
+  </nav>
+  <p class="menu-foot">islamabad, pakistan — <span data-clock></span> pkt</p>
+</div>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1 class="hero-title" aria-label="Syed Muhammad Tayyab, developer and designer">
+      <span class="line"><span class="split">syed muhammad</span></span>
+      <span class="line"><span class="split">tayyab<i>.</i></span></span>
+    </h1>
+
+    <div class="intro">
+      <div class="counter reveal">
+        <span class="count" id="ongoing" data-count="6">0</span>
+        <span class="lbl">ongoing<br>projects</span>
+      </div>
+
+      <div class="commission reveal">
+        <span class="lbl">commissions</span>
+        <a href="mailto:hello@syedtayyab.dev">hello@syedtayyab.dev</a>
+        <small>full-stack · web development roles &amp; freelance</small>
+      </div>
+
+      <div class="building reveal">
+        <div class="building-head">
+          <span>currently building</span><span>industry</span><span>2026</span>
+        </div>
+        <ul id="buildingList"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature / picture -->
+  <section class="feature" id="lab">
+    <div class="feature-art reveal">
+      <canvas id="dots" aria-label="Generative dot field that reacts to the pointer"></canvas>
+      <span class="feature-cap">2026 notes — <b>building with intent</b></span>
+    </div>
+    <div class="feature-text reveal">
+      <p class="big">Full-stack developer and security-minded engineer — I build with MERN and test like a red teamer.</p>
+      <p>BSCS student at FUUAST Islamabad specializing in information security. I've shipped live websites for a hotel and a school, built school portals and security tools, and interned on a red team at NASTP and as a MERN developer at Adivantech.</p>
+      <a class="link-arrow" href="#journal">see experience <span>→</span></a>
+    </div>
+  </section>
+
+  <!-- Selected work -->
+  <section class="work" id="work">
+    <div class="sec-head">
+      <h2>selected work</h2>
+      <span class="sec-meta">featured first: cyber hub · red rock · faith school</span>
+    </div>
+    <div class="grid" id="workGrid"></div>
+  </section>
+
+  <!-- Journal -->
+  <section class="journal" id="journal">
+    <div class="sec-head">
+      <h2>experience &amp; certificates</h2>
+      <span class="sec-meta">2026</span>
+    </div>
+    <ol class="articles" id="articles"></ol>
+    <div class="hover-preview" id="hoverPreview" aria-hidden="true"></div>
+  </section>
+
+  <!-- Archive / sideways scroller -->
+  <section class="archive" id="archive">
+    <div class="sec-head">
+      <h2>latest on github</h2>
+      <div class="arrows">
+        <button id="prevBtn" aria-label="Previous project">←</button>
+        <button id="nextBtn" aria-label="Next project">→</button>
+      </div>
+    </div>
+    <div class="rail" id="rail" tabindex="0" aria-label="Project archive"></div>
+  </section>
+
+  <!-- Info -->
+  <section class="info" id="info">
+    <div class="sec-head">
+      <h2>information</h2>
+      <span class="sec-meta">about</span>
+    </div>
+    <div class="info-grid">
+      <p class="big reveal">Full-Stack Developer · Security-Minded Engineer · MERN Stack. I build fast, honest web products for schools, brands and small businesses — and I know how they get attacked.</p>
+      <dl class="facts reveal">
+        <div><dt>based in</dt><dd>islamabad, pakistan</dd></div>
+        <div><dt>study</dt><dd>BSCS (Information Security), FUUAST Islamabad, 2024 – present</dd></div>
+        <div><dt>before</dt><dd>ICS, IMPGC H-8/2 Islamabad, 2021 – 2023</dd></div>
+        <div><dt>frontend</dt><dd>HTML5, CSS3, JavaScript, React, Three.js, GSAP</dd></div>
+        <div><dt>backend</dt><dd>Node.js, Express, PHP, MySQL, MongoDB, REST APIs</dd></div>
+        <div><dt>security</dt><dd>Wazuh SIEM, Burp Suite, Kali Linux, Aircrack-ng, Python</dd></div>
+        <div><dt>tools</dt><dd>Git &amp; GitHub, Figma</dd></div>
+        <div><dt>status</dt><dd>open to web development &amp; full-stack roles</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>craft signal, not noise —</span><span>craft signal, not noise —</span><span>craft signal, not noise —</span><span>craft signal, not noise —</span>
+    </div>
+  </div>
+
+</main>
+
+<!-- Footer -->
+<footer class="foot" id="contact">
+  <div class="foot-top">
+    <a class="foot-mail" href="mailto:hello@syedtayyab.dev">let's talk<span>→</span></a>
+    <nav class="sitemap" aria-label="Sitemap">
+      <span class="lbl">sitemap</span>
+      <a href="#top">home</a><a href="#work">work</a><a href="#lab">lab</a><a href="#journal">experience</a><a href="#info">information</a><a href="#archive">archive</a><a href="#contact">contact</a>
+    </nav>
+    <nav class="social" aria-label="Social">
+      <span class="lbl">elsewhere</span>
+      <a href="https://github.com/Syed-Muhammad-Tayyab" target="_blank" rel="noopener">github</a>
+      <a href="https://www.linkedin.com/" target="_blank" rel="noopener">linkedin</a>
+      <a href="https://syed-m-tayyab-portfolio.netlify.app" target="_blank" rel="noopener">portfolio</a>
+      <a href="https://thefaithschool.com" target="_blank" rel="noopener">faith school</a>
+    </nav>
+  </div>
+  <div class="foot-bottom">
+    <span>craft signal, not noise.</span>
+    <span>islamabad, pakistan</span>
+    <span><span data-clock></span> pkt</span>
+    <button class="fx-btn" id="fxBtn">press esc for effects <b>(?)</b></button>
+  </div>
+  <p class="foot-credit">© <span id="year"></span> Portfolio Template — Developed by Syed Muhammad Tayyab</p>
+</footer>
+
+<!-- Effects layers -->
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
